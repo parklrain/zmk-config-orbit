@@ -106,12 +106,6 @@
             require-prior-idle-ms = <100>;
         };
 
-        combo_grave {
-            timeout-ms = <50>;
-            key-positions = <1 2>;
-            bindings = <&kp GRAVE>;
-        };
-
         combo_return {
             timeout-ms = <50>;
             key-positions = <19 29>;
@@ -122,7 +116,7 @@
 
         combo_lpar {
             timeout-ms = <50>;
-            key-positions = <2 1>;
+            key-positions = <1 2>;
             bindings = <&kp LPAR>;
         };
 
@@ -134,25 +128,25 @@
 
         combo_cut {
             timeout-ms = <50>;
-            key-positions = <21 11>;
+            key-positions = <11 21>;
             bindings = <&kp LC(X)>;
         };
 
         combo_copy {
             timeout-ms = <50>;
-            key-positions = <22 12>;
+            key-positions = <12 22>;
             bindings = <&kp LC(C)>;
         };
 
         combo_paste {
             timeout-ms = <50>;
-            key-positions = <23 13>;
+            key-positions = <13 23>;
             bindings = <&kp LC(V)>;
         };
 
         combo_undo {
             bindings = <&kp LC(Z)>;
-            key-positions = <20 10>;
+            key-positions = <10 20>;
             timeout-ms = <50>;
         };
 
@@ -166,7 +160,7 @@
 
         combo_rclk {
             bindings = <&mkp RCLK>;
-            key-positions = <28 18>;
+            key-positions = <18 28>;
             timeout-ms = <50>;
             slow-release;
             require-prior-idle-ms = <100>;
@@ -189,14 +183,14 @@
 
         combo_next {
             timeout-ms = <50>;
-            key-positions = <25 15>;
+            key-positions = <15 25>;
             bindings = <&mkp MB5>;
             require-prior-idle-ms = <100>;
         };
 
         combo_bspc {
             bindings = <&kp BSPC>;
-            key-positions = <19 9>;
+            key-positions = <9 19>;
             timeout-ms = <50>;
             slow-release;
             require-prior-idle-ms = <100>;
@@ -204,7 +198,7 @@
 
         combo_lbkt {
             bindings = <&kp LBKT>;
-            key-positions = <3 2>;
+            key-positions = <2 3>;
             timeout-ms = <50>;
         };
 
@@ -222,7 +216,7 @@
 
         combo_rbrc {
             bindings = <&kp RBRC>;
-            key-positions = <6 5>;
+            key-positions = <5 6>;
             timeout-ms = <50>;
         };
 
